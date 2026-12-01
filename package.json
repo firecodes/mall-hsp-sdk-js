@@ -1,7 +1,7 @@
 {
-  "name": "clarity-sdk-js",
+  "name": "mall-hsp-sdk-js",
   "version": "1.0.0",
-  "description": "JavaScript SDK for Clarity Vision API",
+  "description": "JavaScript SDK for mall-hsp Vision API",
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.js",

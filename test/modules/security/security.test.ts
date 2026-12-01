@@ -2,7 +2,7 @@
  * 安全性测试套件
  *
  * 覆盖 XSS 注入、SQL 注入、超长字符串、未认证访问等安全场景。
- * 设计依据：clarity-doc/docs/03-模块设计/基础模块/**\u200b/测试用例.md 第8节安全性测试
+ * 设计依据：mall-hsp-doc/docs/03-模块设计/基础模块/**\u200b/测试用例.md 第8节安全性测试
  */
 import { describe, test, expect, beforeAll, afterAll } from "vitest";
 import { DeptAPI, DatasetAPI, RoleAPI, DictAPI, MenuAPI } from "../../../index";

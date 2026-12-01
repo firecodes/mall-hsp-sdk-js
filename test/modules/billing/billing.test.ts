@@ -531,7 +531,7 @@ describe("AI 计费管理模块接口测试 - AiBillingAPI", () => {
  * 消耗汇总/异常监控/成本管理/对账（AI计费管理 API接口.md）。
  *
  * 后端尚未实现 summary/anomalies/costs/cost-stats/reconcile/import 与 refundStatus 字段：
- * 测试先行契约（以 clarity-doc API接口.md 为行为断言依据），接口 404 或字段缺失时
+ * 测试先行契约（以 mall-hsp-doc API接口.md 为行为断言依据），接口 404 或字段缺失时
  * 正向用例失败暴露，待后端实现后统一验证。
  */
 describe("消耗汇总/异常监控/成本管理/对账（契约先行）", () => {

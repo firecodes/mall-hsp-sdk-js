@@ -957,7 +957,7 @@ describe("AI 对话模块接口测试 - AiConversationAPI", () => {
  * 管理端会话审计与批量操作（F-M08-001 §2.1.9 / API接口.md §2.1）。
  *
  * 后端尚未实现 view=admin / batch / trash / export / compat-calls 路由：
- * 测试先行契约（以 clarity-doc API接口.md 为行为断言依据），接口 404 时正向用例失败暴露，
+ * 测试先行契约（以 mall-hsp-doc API接口.md 为行为断言依据），接口 404 时正向用例失败暴露，
  * 待后端实现后统一验证。数据前缀沿用测试会话，普通用户 403（A0301）。
  */
 describe("管理端会话审计与批量操作 - AiConversationAPI (T-CV-110~117)", () => {

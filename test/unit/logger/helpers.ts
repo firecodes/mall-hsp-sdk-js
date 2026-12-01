@@ -52,7 +52,7 @@ export class CaptureTransport implements LogTransport {
 export function persistedQueue(): LogEntry[] {
   const logger = Logger.getInstance();
   if (!logger) return [];
-  const raw = (logger as any).storage.getItem("clarity_logs");
+  const raw = (logger as any).storage.getItem("mall-hsp_logs");
   return raw ? (JSON.parse(raw) as LogEntry[]) : [];
 }
 

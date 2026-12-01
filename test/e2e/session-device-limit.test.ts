@@ -7,10 +7,10 @@
  *
  *   # ① 开启窗口：环境变量优先于 .env（pydantic-settings），无需改共享 .env 文件
  *   USE_MULTI_POINT=true python scripts/run.py restart python
- *   cd clarity-sdk-js && SESSION_MULTI_POINT=true pnpm test:e2e
+ *   cd mall-hsp-sdk-js && SESSION_MULTI_POINT=true pnpm test:e2e
  *   # ② 关闭窗口并验证恢复
  *   python scripts/run.py restart python
- *   cd clarity-sdk-js && pnpm test:e2e     # 未设 SESSION_MULTI_POINT 时按 false 断言现状
+ *   cd mall-hsp-sdk-js && pnpm test:e2e     # 未设 SESSION_MULTI_POINT 时按 false 断言现状
  *
  * `SESSION_MULTI_POINT` 必须与服务端开关一致：不一致时断言必然失败（不做静默跳过）。
  */

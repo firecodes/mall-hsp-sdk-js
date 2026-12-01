@@ -401,7 +401,7 @@ describe("批量上报与离线缓存", () => {
 
     logger.error("cached-1");
     logger.error("cached-2");
-    const persisted = JSON.parse(store.getItem("clarity_logs")!) as LogEntry[];
+    const persisted = JSON.parse(store.getItem("mall-hsp_logs")!) as LogEntry[];
     expect(persisted.map((l) => l.message)).toEqual(["cached-1", "cached-2"]);
 
     // 模拟页面刷新：重置单例后以同一 storage 重新 install
@@ -416,13 +416,13 @@ describe("批量上报与离线缓存", () => {
     // loadQueue 从 storage 恢复，flush 成功后清空持久化
     await logger2.flush();
     await settleFlush();
-    const after = JSON.parse(store.getItem("clarity_logs") ?? "[]") as LogEntry[];
+    const after = JSON.parse(store.getItem("mall-hsp_logs") ?? "[]") as LogEntry[];
     expect(after.length).toBe(0);
   });
 
   test("离线缓存：storage 损坏时静默丢弃，不阻塞上报", () => {
     const brokenStore = new MemoryStore();
-    brokenStore.setItem("clarity_logs", "{invalid json");
+    brokenStore.setItem("mall-hsp_logs", "{invalid json");
     const logger = Logger.install({
       app: "react",
       appVersion: "1.0.0",

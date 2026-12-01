@@ -1,7 +1,7 @@
 /**
  * 紧凑报告器：面向大模型查阅与疑难排查的双输出
  *
- * 输出到 clarity-sdk-js/test/logs/<backend>/（brief.json 与 detail.json 同步轮转，保留最近 MAX_LOG_FILES 份）：
+ * 输出到 mall-hsp-sdk-js/test/logs/<backend>/（brief.json 与 detail.json 同步轮转，保留最近 MAX_LOG_FILES 份）：
  * - brief.json：简要报告（汇总 + 失败/跳过用例精简信息 + 收集错误），供大模型快速查阅
  * - detail.json：NDJSON 格式详细日志（每行一个 JSON 对象），记录全部用例（含通过），
  *   每例输出完整请求/响应（含时间戳）/耗时/完整堆栈，用于性能分析与疑难排查

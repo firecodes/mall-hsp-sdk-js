@@ -1,5 +1,5 @@
 /**
- * 前端日志字段规范（对齐 clarity-doc/docs/05-改造计划/前端日志监控改造计划.md §3.3）
+ * 前端日志字段规范（对齐 mall-hsp-doc/docs/05-改造计划/前端日志监控改造计划.md §3.3）
  */
 
 export type LogLevel = "ERROR" | "WARN" | "INFO";
@@ -73,7 +73,7 @@ export interface InstallConfig {
   appVersion?: string;
   /** transport 列表（应用端按需组装，缺省仅 ConsoleTransport） */
   transports?: LogTransport[];
-  /** 自定义存储（缺省用 localStorage，离线缓存 key=clarity_logs） */
+  /** 自定义存储（缺省用 localStorage，离线缓存 key=mall-hsp_logs） */
   storage?: LoggerStorage;
   /** React 引用（ErrorBoundary 依赖，React 宿主项目注入） */
   react?: unknown;

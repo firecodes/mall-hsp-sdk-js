@@ -16,8 +16,8 @@ import { createProviderForm } from "#/factories/ai-provider";
 /**
  * AI 模型管理（T-MF-001~008 模型 CRUD + T-MF-197~209 价格版本与权限/不可变约束）
  *
- * 用例编号对齐 clarity-doc/03-模块设计/基础模块/AI模型管理/测试用例.md。
- * 环境：clarity-python（管理端接口需 ai:model:manage 权限，需管理员账号）。
+ * 用例编号对齐 mall-hsp-doc/03-模块设计/基础模块/AI模型管理/测试用例.md。
+ * 环境：mall-hsp-python（管理端接口需 ai:model:manage 权限，需管理员账号）。
  * 数据前缀 test_model_ / test_prov_，beforeAll/afterAll 尽力清理（模型为逻辑删除）。
  */
 describe("AI 模型管理 - AiModelAPI (T-MF-001~008,197~209)", () => {

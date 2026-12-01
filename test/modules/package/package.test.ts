@@ -1,5 +1,5 @@
 // 测试先行契约：package_type/credit_amount/type_stats 等字段后端尚未落地，
-// 用例按 clarity-doc 套餐管理 API 接口文档编写，断言以文档为准；
+// 用例按 mall-hsp-doc 套餐管理 API 接口文档编写，断言以文档为准；
 // 后端落地后条件断言自动生效，无需修改用例。
 import { CouponAPI, OrderAPI, PackageAPI, PromotionAPI } from "../../../index";
 import type { CouponForm, PackageForm, PackagePageVO, PromotionForm } from "@/api/package/model";

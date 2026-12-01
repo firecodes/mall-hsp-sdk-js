@@ -10,7 +10,7 @@ import type { InstallConfig, LogEntry, LogLevel, LogTransport, LoggerStorage } f
  */
 declare const require: (id: string) => any;
 
-const QUEUE_KEY = "clarity_logs";
+const QUEUE_KEY = "mall-hsp_logs";
 const MAX_QUEUE = 100;
 const INITIAL_BACKOFF_MS = 1_000;
 const RATE_LIMIT_WINDOW_MS = 60_000;
@@ -693,9 +693,9 @@ export function defaultStorage(): LoggerStorage {
     if (AsyncStorage?.getItem) {
       const cache = new Map<string, string>();
       // 异步水合上次会话遗留的离线队列
-      AsyncStorage.getItem("clarity_logs")
+      AsyncStorage.getItem("mall-hsp_logs")
         .then((raw: string | null) => {
-          if (raw) cache.set("clarity_logs", raw);
+          if (raw) cache.set("mall-hsp_logs", raw);
         })
         .catch(() => {
           /* 水合失败忽略 */

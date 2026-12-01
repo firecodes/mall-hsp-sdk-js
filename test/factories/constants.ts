@@ -41,7 +41,7 @@ export const USERS = {
     status: 1,
     deptId: 2,
     mobile: "13800000004",
-    email: "dept_admin@clarity.com",
+    email: "dept_admin@mall-hsp.com",
     roleIds: [4] as number[], // DEPT_ADMIN 角色
   },
   USER: {
@@ -52,7 +52,7 @@ export const USERS = {
     status: 1,
     deptId: 2,
     mobile: "13800000005",
-    email: "user@clarity.com",
+    email: "user@mall-hsp.com",
     roleIds: [5] as number[], // USER 角色
     member: { levelCode: "level_0" as const, growthValue: 100 },
   },
@@ -64,7 +64,7 @@ export const USERS = {
     status: 1,
     deptId: 2,
     mobile: "13800000006",
-    email: "vip1@clarity.com",
+    email: "vip1@mall-hsp.com",
     roleIds: [5] as number[], // USER 角色
     member: { levelCode: "level_1" as const, growthValue: 1500 },
   },
@@ -76,7 +76,7 @@ export const USERS = {
     status: 1,
     deptId: 2,
     mobile: "13800000007",
-    email: "vip2@clarity.com",
+    email: "vip2@mall-hsp.com",
     roleIds: [5] as number[], // USER 角色
     member: { levelCode: "level_2" as const, growthValue: 8000 },
   },
@@ -88,7 +88,7 @@ export const USERS = {
     status: 1,
     deptId: 2,
     mobile: "13800000008",
-    email: "svip@clarity.com",
+    email: "svip@mall-hsp.com",
     roleIds: [5] as number[], // USER 角色
     member: { levelCode: "level_3" as const, growthValue: 25000 },
   },

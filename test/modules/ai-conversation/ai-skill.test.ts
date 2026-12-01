@@ -14,7 +14,7 @@ import {
 /**
  * SKILL 管理（F-M08-006 §2.6.11/§2.6.14，管理操作需 ai:skill:manage）。
  *
- * 断言依据 clarity-doc API接口.md §2.12；数据前缀 test_skill_，普通用户 403（A0301），
+ * 断言依据 mall-hsp-doc API接口.md §2.12；数据前缀 test_skill_，普通用户 403（A0301），
  * 禁用 Skill 对普通用户按不存在处理（A0401）。
  */
 describe("SKILL 管理 - AiSkillAPI (T-MF-086~089)", () => {

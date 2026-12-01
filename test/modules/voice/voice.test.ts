@@ -14,7 +14,7 @@ import { createHotwordForm, createStreamAsrSessionForm, createTtsForm } from "#/
  * - 语音能力计费需用户有 AI 积分余额（A0682 余额不足）。测试 beforeAll 通过 ai-billing/adjust 为
  *   admin 充值积分，使 ASR 会话创建 / TTS 参数校验等可跑通。
  * - GET /api/v1/voice/service/status（服务状态监控，权限 voice:service:monitor）：后端未实现，
- *   测试先行契约（以 clarity-doc API接口.md 为契约）。用例保留并按契约断言字段结构，
+ *   测试先行契约（以 mall-hsp-doc API接口.md 为契约）。用例保留并按契约断言字段结构，
  *   接口 404 时正向用例失败暴露，不做条件跳过、不放宽断言；待后端实现后统一验证。
  */
 

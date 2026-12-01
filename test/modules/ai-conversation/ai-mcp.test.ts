@@ -13,7 +13,7 @@ import {
 /**
  * MCP Server 管理（F-M08-006 §2.6.13，管理端需 ai:mcp:manage）。
  *
- * 断言依据 clarity-doc API接口.md §2.11；数据前缀 test_mcp_，普通用户 403（A0301），afterAll 清理。
+ * 断言依据 mall-hsp-doc API接口.md §2.11；数据前缀 test_mcp_，普通用户 403（A0301），afterAll 清理。
  *
  * 注册的 Server 必须随用例清理：后端 10 分钟周期巡检会把所有启用中 Server 探一遍，
  * 残留的启用 Server 会持续拖慢后端（每轮巡检耗时随残留条数线性增长）。

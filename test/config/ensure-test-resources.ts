@@ -35,7 +35,7 @@ const RESOURCE_REL_PATHS = [
 
 /** 优先使用含 Pillow/numpy 的 venv python，兜底用系统 python3 */
 function resolvePython(projectRoot: string): string {
-  const venvPython = path.join(projectRoot, "clarity-python/.venv/bin/python");
+  const venvPython = path.join(projectRoot, "mall-hsp-python/.venv/bin/python");
   return fs.existsSync(venvPython) ? venvPython : "python3";
 }
 

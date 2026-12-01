@@ -6,7 +6,7 @@ import { USERS } from "#/factories/constants";
 import { createAgentQuery } from "#/factories/ai-agent";
 
 /**
- * AI 域跨端对齐补测（对 clarity-python 运行）：
+ * AI 域跨端对齐补测（对 mall-hsp-python 运行）：
  *
  * 1. `GET /api/v1/ai/agents/config-defaults`：代码常量 REASONING_DEFAULTS
  *    （service/ai/strategies/agent_config_resolver.py）的对外只读契约，九个 camelCase 字段与常量同值；
