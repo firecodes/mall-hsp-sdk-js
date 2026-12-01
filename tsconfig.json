@@ -1,0 +1,55 @@
+{
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "./dist",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "target": "ESNext",
+    "lib": ["esnext", "DOM"],
+    "types": ["node"],
+    "typeRoots": ["./node_modules/@types", "./src/types"],
+    "forceConsistentCasingInFileNames": true,
+    "sourceMap": true,
+    "declaration": true,
+    "declarationDir": "./dist",
+    "declarationMap": true,
+    "emitDeclarationOnly": false,
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    "paths": {
+      "@/*": ["./src/*"],
+      "#/*": ["./test/*"]
+    },
+    "strict": true,
+    "isolatedModules": true,
+    // 下游（uniapp 继承 @vue/tsconfig）开启该开关；SDK 源码被各端直接纳入类型检查，
+    // 这里同步开启以保证 type-only 导入不回归
+    "verbatimModuleSyntax": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true
+  },
+  "include": [
+    "index.ts",
+    "tsup.config.ts",
+    "vitest.config.ts",
+    "vitest.unit.config.ts",
+    "vitest.e2e.config.ts",
+    "./src/**/*.ts",
+    "./src/**/*.d.ts",
+    "./test/**/*.ts",
+    "./test/**/*.d.ts"
+  ],
+  "exclude": ["node_modules", "dist", "**/*.js"]
+}
