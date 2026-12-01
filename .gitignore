@@ -1,0 +1,496 @@
+# =============================================================================
+# Clarity Vision - 修正版统一 GitIgnore 规则
+# 注意：根据项目实际目录结构调整路径匹配
+# =============================================================================
+**/.vitepress/cache
+**/.vitepress/dist
+# =============================================================================
+# 根目录级别的构建输出和临时文件
+# =============================================================================
+# 根目录下的构建输出
+/target/
+/node_modules/
+/logs/
+/.pytest_cache/
+/data/
+derby.log
+
+# 通用系统文件（全局匹配）
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =============================================================================
+# IDE 配置（所有层级）
+# =============================================================================
+
+*.iml
+*.ipr
+*.iws
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# =============================================================================
+# Java 项目 (clarity-java, clarity-android)
+# =============================================================================
+# Java 编译输出（所有层级）
+**/target/
+**/build/
+**/out/
+**/gen/
+**/bin/
+
+# Java 打包文件
+*.jar
+*.war
+*.nar
+*.ear
+*.aar
+*.apk
+*.ap_
+*.aab
+
+# Java 编译类文件
+*.class
+
+# Java 相关工具文件
+*.log
+**/logs/
+.mvn/
+dependency-reduced-pom.xml
+**/.flattened-pom.xml
+release.properties
+buildNumber.properties
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# 虚拟机错误日志
+hs_err_pid*
+replay_pid*
+
+# Gradle
+.gradle/
+**/gradle/native/
+**/gradle/wrapper/dists/
+**/gradle/.tmp/
+**/gradle/caches/
+**/gradle/jdks/
+**/gradle/daemon/
+local.properties
+
+# =============================================================================
+# Python 项目 (clarity-python, clarity-algorithm)
+# =============================================================================
+# Python 字节编译（所有层级）
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Python 分发/打包（所有层级）
+**/build/
+**/develop-eggs/
+**/dist/
+**/downloads/
+**/eggs/
+**/.eggs/
+**/lib/
+**/lib64/
+**/parts/
+**/sdist/
+**/var/
+**/wheels/
+**/share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Python 测试和覆盖率（所有层级）
+**/htmlcov/
+**/htmlcov/*
+**/.coverage
+**/.coverage.*
+**/.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+**/.pytest_cache/
+**/.tox/
+**/.nox/
+
+# Python 环境文件
+**/.env*
+!**/.env.*.example
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Python 工具
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Django/Flask
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+.webassets-cache
+
+# 算法项目特定（所有层级）
+clarity-algorithm/cache/
+**/trained_model/
+**/deploy/
+**/pretrained_models/
+**/results/
+**/ohaze_results/
+**/wandb/
+**/tb_logger*/
+
+# 算法特定文件
+*.pth
+*.pth.tar
+
+# 数据集和实验（所有层级）
+**/datasets/
+**/experiments*/
+**/experiments/
+
+# 临时文件
+tmp*/
+
+# =============================================================================
+# Node.js 项目 (clarity-front-vue, clarity-front-react, clarity-react-native)
+# =============================================================================
+# Node.js 依赖（所有层级）
+**/node_modules/
+**/jspm_packages/
+**/bower_components/
+
+# Node.js 构建输出（所有层级）
+**/dist/
+**/dist-ssr/
+**/build/
+
+# Node.js 缓存文件
+**/.cache/
+**/.parcel-cache/
+**/.nyc_output/
+**/.rpt2_cache/
+**/.rts2_cache_cjs/
+**/.rts2_cache_es/
+**/.rts2_cache_umd/
+
+# TypeScript
+*.tsbuildinfo
+
+# 包管理器
+.npm
+.yarn-integrity
+.pnpm-debug.log*
+# package-lock.json
+# pnpm-lock.yaml
+# yarn.lock
+
+# Node.js 日志（所有层级）
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Node.js 运行时文件
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Node.js 工具相关
+.eslintcache
+.stylelintcache
+.node_repl_history
+
+# =============================================================================
+# 前端特定 (Vue/React)
+# =============================================================================
+# Vue/Nuxt
+**/.nuxt/
+**/.vuepress/dist/
+.temp/
+
+# Next.js
+**/.next/
+
+# Storybook
+**/storybook-static/
+*storybook.log
+
+# 前端页面级测试产物（playwright.config.ts 的 outputDir 与 reporter 输出根）
+test_result/
+
+# =============================================================================
+# Go 项目 (clarity-go)
+# =============================================================================
+# Go 可执行文件
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go 测试文件
+*.test
+# 但 vite 的 mode 环境文件 .env.test 是配置而非测试产物，需放行（git 取最后匹配项）
+!**/.env.test
+
+# Go 覆盖率
+*.out
+
+# Go 工作区
+go.work
+
+# Go 依赖 (根据需要启用)
+# vendor/
+
+# Go 项目特定（所有层级）
+/clarity-go/data/
+__debug*
+
+# =============================================================================
+# Android 开发 (clarity-android, Flutter Android部分)
+# =============================================================================
+# Android 构建输出（所有层级）
+**/build/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+
+# Android 配置
+local.properties
+*.properties
+
+# Android 打包文件
+*.apk
+*.aab
+*.dex
+
+# Android 签名文件
+*.jks
+*.keystore
+*.keystore.*
+
+# Android NDK
+obj/
+
+# =============================================================================
+# Flutter 开发 (clarity_flutter)
+# =============================================================================
+# Flutter/Dart 全局
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+
+# Flutter 构建输出（所有层级）
+**/build/
+**/coverage/
+
+# Flutter Android 调试
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+
+# Flutter iOS
+**/ios/Flutter/.last_build_id
+
+# Flutter 特定文件
+app.*.symbols
+app.*.map.json
+
+# Flutter 生成文件和可执行文件
+**/android/gradlew
+**/android/gradlew.bat
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/linux/flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+**/windows/flutter/ephemeral/
+
+# =============================================================================
+# React Native 开发 (clarity-react-native)
+# =============================================================================
+# Metro
+.metro-health-check*
+
+# React Native Bundle
+*.jsbundle
+
+# React Native CocoaPods
+**/Pods/
+/vendor/bundle/
+
+# React Native Fastlane
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# React Native Xcode
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+**/.xcode.env.local
+
+# =============================================================================
+# 其他模块特定规则
+# =============================================================================
+# LaTeX 论文 (clarity-paper)
+*.aux
+*.lof
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+.*.lb
+*.dvi
+*.xdv
+*-converted-to.*
+*.bbl
+*.bcf
+*.blg
+*-blx.aux
+*-blx.bib
+*.run.xml
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.synctex.gz(busy)
+*.pdfsync
+
+
+# =============================================================================
+# 项目根目录特殊文件
+# =============================================================================
+# 根目录级别的特定文件
+storybook-static/
+.stats.html
+
+# =============================================================================
+# Python 测试/覆盖率产物（所有层级）
+# =============================================================================
+**/.pytest_cache/
+**/.ruff_cache/
+**/.coverage
+**/htmlcov/
+
+# =============================================================================
+# Flutter / RN 第三方插件符号链接自动生成物
+# =============================================================================
+clarity_flutter/windows/flutter/ephemeral/
+clarity_flutter/ios/Runner/Assets.xcassets/*/README.md
+
+# =============================================================================
+# 重要！需要保留的文件（排除忽略）
+# =============================================================================
+!clarity_flutter/lib
+!scripts/chrome-debug/lib
+.idea/
+.vscode/.chrome
+.vscode/.msedge
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+!debug.keystore
+
+# =============================================================================
+# 说明
+# =============================================================================
+# 1. 使用 **/ 前缀表示匹配所有子目录中的该文件夹
+# 2. 根目录直接存在的文件夹直接用 文件夹名/ 忽略
+# 3. 文件名（无路径前缀）在所有层级都生效
+# 4. 环境配置文件已忽略，生产环境请使用环境变量
+clarity-sdk-js/test/resources
+
+**/.torch_extensions
+
+clarity-sdk-js/.session-cache.json
+
+# 项目根目录数据
+/datasets
+/models
+
+.agent
+docker-compose-dev.yml
+.codebuddy/teams/
+.codebuddy/.state/
+clarity-test/kb_eval/reports/
+clarity-python/upload
+
+# Agent 设计评审/浏览器调试产物（过程文件，不入库）
+design-review/
+.playwright-cli/
+
+# 验收证据截图（留在房间附件/MR，不入库）
+acceptance-*.png
+
+# =============================================================================
+# 每机本地的私密种子（machine-local private seed）
+# -----------------------------------------------------------------------------
+# config/sql/data/zz_private_*.sql：由各机就地生成、只含密文（如供应商 API Key 密文），
+# 供 DB 重置 / docker 首启时自动回灌；明文不入库、本文件亦不入库。
+# =============================================================================
+config/sql/data/zz_private_*.sql
+
+# -----------------------------------------------------------------------------
+# scripts/tooling/backup/：setup-toolchain-*.sh 生成的机器本地备份（含个人 .zshrc/.bashrc，
+# 可能含内网凭据），只应留在本机，不入库。
+# =============================================================================
+scripts/tooling/backup/
